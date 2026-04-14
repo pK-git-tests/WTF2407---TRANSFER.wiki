@@ -1,1 +1,0 @@
-Please check all the infromation in the side menu where you can find everything you need about our transfer, if you have any questions then please reach out to R4s. Thank you everyone!
