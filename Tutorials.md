@@ -43,4 +43,9 @@
 1. Tap Dismiss
 1. Choose how many to remove and confirm
 1. Verify there are no troops in Enlistment Office, you may dismiss troops from there as well.
+
+**Think about ratio when you dismiss your troops - lancers should be the first to go and you should be good to go with only around 100K-200K lancers.**
+**Your infantry is the most important, then marksmen and lancers should be first to go.**
+- Something like 60/10/30 ratio might be good enough
+- Someone suggested to drop all lancers
 <img width="888" height="592" alt="image" src="https://github.com/user-attachments/assets/16054c02-b716-4103-9eb7-edb2f1ecd25d" />
