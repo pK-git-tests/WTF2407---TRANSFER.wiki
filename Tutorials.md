@@ -1,3 +1,13 @@
+## How to transfer 
+
+### Players over limit
+- Remove all hero gear, reset all hero levels
+- If you are over limit then dismiss troops to reach below 420M (DON'T OVER DO IT!)
+- Leave alliance, bring home all marches and heal infirmary. Accept the invitation, confirm transfer.
+
+### Players under limit
+- Leave alliance, bring home all marches and heal infirmary. Accept the invitation, confirm transfer.
+
 ### Free Transfer Guide
 1. Go to State Transfer Tab prior to Reset
 1. Verify you have the number of required transfer passes in top left corner of transfer tab.
@@ -12,15 +22,6 @@
 1. You will receive a warning message that you may lose RSS.  Disregard and click transfer immediately.  This entire process should only take 1 to 2 seconds at reset.
 1. Once you arrive at destination state, reach out one of our members there.
 1. Happy travels!
-
-## How to transfer
-### Players over limit
-- Remove all hero gear, reset all hero levels
-- If you are over limit then dismiss troops to reach below 420M (DON'T OVER DO IT!)
-- Leave alliance, bring home all marches and heal infirmary. Accept the invitation, confirm transfer.
-
-### Players under limit
-- Leave alliance, bring home all marches and heal infirmary. Accept the invitation, confirm transfer.
 
 ### How to dismiss troops
 * Dismiss Troops Option During Transfer Phase 2 & 3:
