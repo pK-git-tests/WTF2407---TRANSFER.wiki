@@ -1,5 +1,5 @@
 
-### Special invites:
+### Special invites
 - p K 373572811
 - Nico_at٭࿐ 376029889
 
