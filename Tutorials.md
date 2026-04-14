@@ -23,6 +23,18 @@
 1. Once you arrive at destination state, reach out one of our members there.
 1. Happy travels!
 
+### How to reduce Hero Power for Transfer
+* Remove Hero Gear (on your heroes) 
+  * Go to each hero, gear tab, unequip all. 
+    * This lowers your visible power 
+    * Helps you get under the transfer power cap 
+* Drill Camp (if you still need to reduce power)
+  * Pull all heroes out of Drill Camp 
+    * Cooldown is 24 hours or you may use gems to wave cooldown, then you add them all back in new state
+    * If you still are in need to reduce power you may reset other heroes outside of drill camp to level 1.   
+    * All hero xp will be refunded to you without any loss. 24 hour cooldown before resetting the level of the same hero or you may use gems to wave cooldown
+
+
 ### How to dismiss troops
 * Dismiss Troops Option During Transfer Phase 2 & 3:
 1. Open your Profile
