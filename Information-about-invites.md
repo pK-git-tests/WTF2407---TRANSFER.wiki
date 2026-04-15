@@ -18,8 +18,12 @@ For regular invites, we have compiled a list of people, with priority given to t
 - OG Rawls    376767691
 - Berlín    343032416
 - Fishback Dagny    369852381
-- +2 more (will be specified)
+- VlEMON	373884378
+- _Leo_	        361314514
+- βΘΓᗫȮβᏝᙀᙓ	375080166
+- Falcon	374392121
 
 ### Free transfer
 - The rest will have to risk free transfer immediately after the reset from Thursday to Friday, we expect the state to fill up really quickly, so you have to be as fast as possible.
 - In a moment I will send instructions on how to proceed as efficiently as possible with dismissing units and how to transfer, especially for those with open transfer, so that they are as fast as possible.
+- **If our state will be full then you can try to jump into 2450 or 2439 - both states are friendly and should be in the same transfer window next month so you can reunite with us in a month instead of staying in 2407 where you can reunite with us in 2 months.**
