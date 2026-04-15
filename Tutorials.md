@@ -8,7 +8,7 @@
 ### Players under limit
 - Leave alliance, bring home all marches and heal infirmary. Accept the invitation, confirm transfer.
 
-### Free Transfer Guide
+## Free Transfer Guide
 1. Go to State Transfer Tab prior to Reset
 1. Verify you have the number of required transfer passes in top left corner of transfer tab.
 1. Say your goodbyes to everyone
@@ -22,6 +22,15 @@
 1. You will receive a warning message that you may lose RSS.  Disregard and click transfer immediately.  This entire process should only take 1 to 2 seconds at reset.
 1. Once you arrive at destination state, reach out one of our members there.
 1. Happy travels!
+
+### Free transfer information
+- Check the video at the end of this page to to know what to expect
+- Set your alarm few minutes before reset and be ready on the final page where is the countdown
+- Make sure you met all the transfer requirements and you have there 7 green ticks!
+- When the button is available click on it and following buttons as soon as possible - only the fastest ones will get to their destination!
+- If the state is full and you didn't make it then you have 2 options:
+  - If you want to reunite with us in a month and have enough passes for 2 jumps then try to get into states **2450 or 2439** - both are friendly and you would be safe there
+  - If you are ok to wait 2 months then return back to WTF and we can try it again in 2 months
 
 ### How to reduce Hero Power for Transfer
 * Remove Hero Gear (on your heroes) 
@@ -49,3 +58,7 @@
 - Something like 60/10/30 ratio might be good enough
 - Someone suggested to drop all lancers
 <img width="888" height="592" alt="image" src="https://github.com/user-attachments/assets/16054c02-b716-4103-9eb7-edb2f1ecd25d" />
+
+[VIDEO HOW TO TRANSFER](https://www.youtube.com/shorts/PeSHRGRdm9k)
+
+
