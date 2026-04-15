@@ -59,6 +59,7 @@
 - Someone suggested to drop all lancers
 <img width="888" height="592" alt="image" src="https://github.com/user-attachments/assets/16054c02-b716-4103-9eb7-edb2f1ecd25d" />
 
+## VERY IMPORTANT - EVERYONE TAKE A LOOK!
 [VIDEO HOW TO TRANSFER](https://www.youtube.com/shorts/PeSHRGRdm9k)
 
 
