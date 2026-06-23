@@ -13,7 +13,7 @@ For regular invites, we have compiled a list of people, with priority given to t
 - 329742398 | Lordess
 - 374785663 | Maximummadness
 - 343032416 | Berlín
-- 392692059 | [ART]ᬊᬁShë_devil ×͜×᭄
+- 392692059 | ᬊᬁShë_devil ×͜×᭄
 - 358527026 | reder (vuvuzela)
 - 375653622 | RASH
 - 374392121 | Falcon
