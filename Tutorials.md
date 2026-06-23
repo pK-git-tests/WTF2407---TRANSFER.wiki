@@ -1,8 +1,11 @@
 ## How to transfer 
+- YOU CANNOT RECEIVE INVITE IF YOU ARE OVER 525M LIMIT
+- After reset get dressed of hero gear, reset all your heroes and activate shield in case TKO would like to visit us - if you won't be online then wait with this till morning
+
 
 ### Players over limit
 - Remove all hero gear, reset all hero levels
-- If you are over limit then dismiss troops to reach below 420M (DON'T OVER DO IT!)
+- If you are over limit then dismiss troops to reach below 525M (DON'T OVER DO IT!)
 - Leave alliance, bring home all marches and heal infirmary. Accept the invitation, confirm transfer.
 
 ### Players under limit
